@@ -5,9 +5,8 @@
 
 - install hifiberry dac (reboot etc etc)
 
-- tce install ladspa
-- tce install compiletc
-- wget ADCf
+- tce-load -wi ladspa.tcz compiletc.tcz
+- copy acdf to new place
 - make it
 - make install
 
