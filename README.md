@@ -5,7 +5,7 @@
 
 - install hifiberry dac (reboot etc etc)
 
-- tce-load -wi ladspa.tcz compiletc.tcz
+- tce-load -wi ladspa.tcz ladspa-dev.tcz compiletc.tcz
 - copy acdf to new place
 - make it
 - make install
