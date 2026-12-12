@@ -10,8 +10,10 @@
 - make it
 - make install
 
-- edit /opt/.filelist - adding usr/local/lib/ladspa/ACDf.so
-- backup
+echo 'usr/local/lib/ladspa/ACDf.so' | sudo tee -a /opt/.filetool.lst
+echo 'etc/asound.conf'              | sudo tee -a /opt/.filetool.lst
+
+pcp bu
 
 - use asound.conf (replacing with /usr/local/lib/ladspa)
 
